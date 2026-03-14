@@ -1,0 +1,51 @@
+    body{
+        font-family: Arial, sans-serif;
+        background: #ffffff; /* đổi thành trắng */
+        margin: 0;
+    }
+
+    .container{
+        width: 80%;
+        margin: auto;
+        background: #ffffff;
+    }
+
+    .container{
+        width: 80%;
+        margin: auto;
+        background: white;
+    }
+
+    .header{
+        background: #ff4d00;
+        color: white;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    .header h1{
+        margin: 0;
+        font-size: 32px;
+    }
+
+    .header p{
+        margin-top: 10px;
+        font-size: 16px;
+    }
+
+    .content{
+        padding: 30px 40px;
+        line-height: 1.7;
+    }
+
+    .content h3{
+        margin-top: 25px;
+    }
+
+    .content ul{
+        margin-left: 20px;
+    }
+
+    .content li{
+        margin-bottom: 8px;
+    }
